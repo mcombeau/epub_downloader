@@ -1,5 +1,7 @@
 # EPUB Downloader
 
+> **⚠️ This repository will be deleted on January 1, 2027.** Fork it before then if you want to keep the code. See #12 .
+
 This script downloads an ebook from an online reader and creates an EPUB file for offline viewing.
 
 Though this script can be used if you know the URL to a remote EPUB archive, it is specifically designed to handle finding EPUB URLs for the following sites:
